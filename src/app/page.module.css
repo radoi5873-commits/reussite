@@ -1,0 +1,518 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  color: white;
+  background-color: var(--dark-blue);
+  overflow: hidden;
+}
+
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.heroHighlight {
+  color: var(--primary-orange);
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Quick Actions */
+.quickActions {
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+  padding-bottom: 40px;
+}
+
+.quickActionsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.actionItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px;
+  gap: 10px;
+  transition: background-color 0.3s;
+  color: var(--dark-blue);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-right: 1px solid var(--border-color);
+}
+
+.actionItem:last-child {
+  border-right: none;
+}
+
+.actionItem:hover {
+  background-color: var(--background-light);
+}
+
+.actionIcon {
+  font-size: 24px;
+  color: var(--primary-orange);
+}
+
+.actionItem:nth-child(2) .actionIcon {
+  color: var(--whatsapp-green);
+}
+
+/* About Section */
+.section {
+  padding: 80px 0;
+}
+
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .aboutContent {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.aboutImage {
+  flex: 1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.aboutImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.aboutText {
+  flex: 1;
+}
+
+.aboutText p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Programs Section */
+.programsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .programsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.programCard {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.programCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.programIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.iconYellow { background-color: #FFF3E0; color: #F57C00; }
+.iconGreen { background-color: #E8F5E9; color: #388E3C; }
+.iconBlue { background-color: #E3F2FD; color: #1976D2; }
+
+.programInfo h3 {
+  color: var(--dark-blue);
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.programInfo p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Stats Banner */
+.statsBanner {
+  background-color: var(--primary-orange);
+  color: white;
+  padding: 60px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.statItem h3 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.statItem p {
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* Why Choose Us */
+.featuresGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+@media (min-width: 768px) {
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.featureItem {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.featureIcon {
+  color: var(--primary-orange);
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.featureInfo h4 {
+  color: var(--dark-blue);
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.featureInfo p {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Gallery */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+@media (min-width: 768px) {
+  .galleryGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.galleryItem {
+  aspect-ratio: 1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.galleryItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.galleryItem:hover img {
+  transform: scale(1.1);
+}
+
+.centerBtn {
+  display: flex;
+  justify-content: center;
+}
+
+/* Team Section */
+.teamGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .teamGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.teamCard {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.teamImage {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.teamImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.teamInfo h4 {
+  color: var(--dark-blue);
+  margin-bottom: 2px;
+  font-size: 1.1rem;
+}
+
+.teamInfo p {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+
+.teamInfo span {
+  font-size: 0.8rem;
+  color: var(--primary-orange);
+  font-weight: 500;
+}
+
+/* Testimonials */
+.testimonialsContainer {
+  background-color: #f1f8e9;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.stars {
+  color: #FFB300;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.quote {
+  font-size: 1rem;
+  font-style: italic;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.author {
+  font-weight: 600;
+  color: var(--dark-blue);
+}
+
+/* Events */
+.eventsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.eventCard {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.eventImage {
+  width: 120px;
+  flex-shrink: 0;
+}
+
+.eventImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eventInfo {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.eventInfo h4 {
+  color: var(--dark-blue);
+  margin-bottom: 5px;
+}
+
+.eventInfo p {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.eventDate {
+  font-size: 0.8rem;
+  color: #888;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Enrollment Form */
+.enrollmentSection {
+  background-color: white;
+}
+
+.formContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup input, .formGroup select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.formGroup input:focus, .formGroup select:focus {
+  outline: none;
+  border-color: var(--primary-orange);
+}
+
+.formBtn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+}
+
+/* CTA Banner */
+.ctaBanner {
+  background: linear-gradient(135deg, var(--primary-orange), #ff9800);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.ctaBanner h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.ctaBanner p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btnWhite {
+  background-color: white;
+  color: var(--primary-orange);
+}
+
+.btnWhite:hover {
+  background-color: var(--background-light);
+  color: var(--primary-orange);
+}
